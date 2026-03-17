@@ -1,4 +1,4 @@
-export const students = Array.from({ length: 500 }, (_, i) => ({
+export const students = Array.from({ length: 10 }, (_, i) => ({
   id: i,
   name: `Mahasiswa ke-${i}`,
   // Menggunakan source.unsplash.com dengan parameter random agar tidak kena cache
